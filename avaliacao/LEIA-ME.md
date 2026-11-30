@@ -1,28 +1,25 @@
-# Avaliação com usuários — passo a passo
+# Avaliação com usuários
 
-Material para a entrega final de INF01043 (teste de usabilidade somativo, pelo menos 5 participantes).
+Material da entrega final de INF01043 (Sprint 3). Avaliação somativa com exploração livre, remota e não moderada:
+22 participantes entre 17 e 26/11/2026.
 
 | Arquivo | Para quê |
 |---|---|
-| `Protocolo de avaliação - Plantify.docx` | Hipóteses, variáveis, roteiro com as falas do facilitador, tarefas e critérios de sucesso. Anexos para imprimir: termo de consentimento, cartões de tarefa e ficha de observação. |
-| `Questionário (Google Forms) - Plantify.md` | Texto pronto para montar o formulário no Google Forms (termo, perfil, SUS, compreensão e comentários). |
-| `Planilha de resultados - Plantify.xlsx` | Recebe as fichas e as respostas do Forms e calcula tudo: taxa de sucesso, tempos, SEQ, SUS, comparação rápido × detalhado e o resultado de cada hipótese, com gráficos. |
-| `../apresentacao/Apresentação final - Plantify.pptx` | Slides da apresentação. Os espaços em **amarelo** são os dados do teste: preencha com a aba "Resumo" da planilha. |
+| `Relatório da avaliação - Plantify.docx` / `.pdf` | Protocolo, hipóteses e variáveis, método de análise, resultados, discussão, limitações e lições aprendidas. O Anexo A traz o questionário completo. |
+| `Questionário aplicado - Plantify.md` | As 53 perguntas do Google Forms, na ordem em que foram aplicadas. |
+| `Respostas do questionário - Plantify.csv` | Exportação das respostas do Forms, sem alterações. |
+| `Planilha de resultados - Plantify.xlsx` | Recebe o CSV e calcula tudo com fórmulas: perfil, SUS, UEQ com benchmark, funções usadas, correlações de Spearman e o veredito de cada hipótese. |
+| `analise/analisar.py` | A mesma análise em Python (scipy), incluindo Mann-Whitney e Fisher. Uso: `python analisar.py "<csv>" resultados.json` |
+| `../apresentacao/Apresentação final - Plantify.pptx` | Slides da apresentação final, com notas do apresentador. |
 
-## Antes dos testes
-1. Montar o Google Forms com o texto do `.md`, **na mesma ordem** das perguntas.
-2. Imprimir os anexos do protocolo: uma ficha de observação por participante e um jogo de cartões de tarefa.
-3. Instalar o Plantify no celular de teste (https://extreme500.github.io/Plantify/ → "Adicionar à tela inicial").
+## Resultado em uma linha
+SUS 82,7 ("Bom"); UEQ excelente em atratividade, perspicuidade e eficiência, mais fraco em estimulação e inovação.
+Das 10 hipóteses, H9 foi confirmada (mais tempo → mais funções; ρ = 0,62, p = 0,002), H5 ficou como tendência,
+H6–H8 ficaram inconclusivas e as demais não foram confirmadas.
 
-## Em cada sessão
-Seguir o roteiro (seção 7 do protocolo). Antes de começar: *Configurações → Restaurar dados de demonstração*.
+## Para atualizar com novas respostas
+1. Exportar as respostas do Forms (CSV).
+2. Colar na aba **Respostas** da planilha a partir de A1 (somente valores). As outras abas recalculam sozinhas (até 100 respostas).
 
-## Depois dos testes
-1. Digitar as fichas na aba **Tarefas** da planilha.
-2. Exportar as respostas do Forms e colar (somente valores) na aba **Questionário**, a partir de A3.
-3. Copiar os números da aba **Resumo** para os espaços amarelos dos slides (e, se quiserem, os gráficos da aba **Gráficos**).
-4. Completar nos slides a análise qualitativa (problemas observados e citações) e revisar limitações e lições aprendidas.
-
-## Entrega (.zip com o nome dos integrantes)
-Ex.: `Arthur Rigo, Gabriel Knopp, Thiago Noll e Vitor Feijó.zip`, contendo os slides (.pptx), o protocolo, o questionário,
-a planilha preenchida e um arquivo de texto com o link do protótipo: https://extreme500.github.io/Plantify/
+## Entrega
+A pasta `../Entrega` reúne os arquivos a enviar e o `.zip` com o nome dos integrantes.
