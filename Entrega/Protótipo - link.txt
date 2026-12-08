@@ -1,16 +1,1 @@
-Plantify · protótipo de alta fidelidade (INF01043 · Arthur Rigo, Gabriel Knopp, Thiago Noll e Vitor Feijó)
-
-O protótipo final foi construído como aplicativo web (PWA), no lugar de um arquivo .fig.
-Ele roda direto no navegador do celular ou do computador, sem instalar nada:
-
-  https://extreme500.github.io/Plantify/
-
-Código-fonte: https://github.com/extreme500/Plantify
-
-Como usar
-- Abra o link e entre como visitante, ou crie uma conta (explorador ou especialista).
-  Os dados ficam salvos só no aparelho.
-- Fora do Campus do Vale, o app mostra uma posição simulada (ponto roxo), que pode ser arrastada.
-- Conta de moderação da demonstração: moderacao@plantify.app / senha moderacao
-- Configurações → "Restaurar dados de demonstração" volta o app ao estado inicial.
-- No celular, "Adicionar à tela inicial" instala o app, que passa a funcionar sem internet.
+https://extreme500.github.io/Plantify/
